@@ -21,19 +21,20 @@ Exploitation – confirmed and leveraged an injection flaw to reach a restricted
 Post-exploitation analysis – offline recovery of protected file contents, followed by metadata/forensic review of the recovered documents.
 Pivoting on evidence – a clue surfaced during forensic analysis led to the discovery of a second, independent exposure elsewhere on the server.
 Reporting – findings written up as a formal client-facing report: executive summary, methodology, findings with evidence, CVSS-style risk ratings, and remediation guidance.
-Key Findings (Summary)
-#	Finding	Risk
+Key Findings 
+**#	Finding	Risk**
 1	SQL injection in the login form enabling authentication bypass	Critical
 2	Weak/predictable encryption passwords on sensitive documents, recoverable via dictionary attack	High
 3	Sensitive internal information left in document metadata	Medium
 4	Unauthenticated, publicly accessible backup file exposing internal organisational data	Critical
 Full technical detail, proof-of-exploitation evidence and remediation guidance are documented in the client-facing report (not published here, as it contains full exploitation evidence intended for the training reviewer).
 
-Lessons Learned
+**Lessons Learned**
 Small, easily-overlooked details (a file metadata comment) can expose much larger, unrelated weaknesses — a reminder to always check beyond the obvious attack surface during an assessment.
 Password/encryption strength matters even for data at rest, not only for live authentication.
 Clear, evidence-backed reporting is as much a core deliverable of a pentest as the exploitation itself.
-Disclaimer
+
+**Disclaimer**
 Conducted in an authorised, controlled training environment only. These techniques must never be applied to any system without explicit written permission from its owner.
 
 Thomas Kerempe — BSc Cybersecurity & Digital Forensics
